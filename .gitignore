@@ -1,0 +1,18 @@
+# FER-2013 dataset from Kaggle
+data/
+
+# Virtual environment
+.venv/
+
+# Model weights (large files)
+*.pt
+*.pth
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
