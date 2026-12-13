@@ -12,7 +12,6 @@ This project classifies facial expressions into 7 classes (angry, disgust, fear,
 ├── results/               # saved outputs from my run
 │   ├── cnn/
 │   ├── transfer/
-│   ├── transfer_results/
 │   └── per_class_f1_comparison.png
 ├── fer_setup.ipynb        # setup, data loading and preprocessing
 ├── fer_models.ipynb       # model training and evaluation
