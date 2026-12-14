@@ -1,6 +1,6 @@
 # Face-Recognition
 
-This project classifies facial expressions into 7 classes (angry, disgust, fear, happy, neutral, sad, surprise) using the FER-2013 dataset. It compares a CNN trained from scratch with a ResNet transfer learning model, both with a frozen backbone and fine-tuned.
+This project classifies facial expressions into 7 classes (angry, disgust, fear, happy, neutral, sad, surprise) using the FER-2013 dataset. It compares a CNN trained from scratch with a ResNet transfer learning model.
 
 ## Project structure
 
