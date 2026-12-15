@@ -22,7 +22,13 @@ This project classifies facial expressions into 7 classes (angry, disgust, fear,
 
 Requires Python 3.10 to 3.12.
 
-### 1. Create and activate a virtual environment
+## 1. cd into the project folder
+
+```
+cd path/to/your-project/Face-Recognition
+```
+
+### 2. Create and activate a virtual environment
 
 **Windows**
 ```
@@ -36,12 +42,12 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-### 2. Install the packages
+### 3. Install the packages
 ```
 pip install -r requirements.txt
 ```
 
-### 3. Optional: GPU support
+### 4. Optional: GPU support
 
 The code automatically uses a GPU if one is available (NVIDIA, AMD ROCm, Intel Arc, or Apple Silicon) and otherwise runs on the CPU. The default install works on any machine. For faster training, replace PyTorch with the build for your GPU:
 
